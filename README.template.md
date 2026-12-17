@@ -1,75 +1,68 @@
-<!--
-  README.md is GENERATED from this file by scripts/generate_profile.py — edit THIS file (and featured.yml), never README.md alone.
-  Tokens (double braces): picture:dark.svg,light.svg|alt text  -> theme-paired <picture>
-                          featured_section | snake_section | activity_summary | linkedin | updated | username
--->
+<!-- Generated from README.template.md by scripts/generate_profile.py. Edit this template and featured.yml. -->
+
+<a id="top"></a>
+
 <div align="center">
 
-{{picture:assets/banner.svg,assets/banner-light.svg|Vasundhara Dixit — Data Analyst, Python Developer, Agentic AI Developer. Data, intelligent systems and healthcare technology.|100%}}
+<img src="{{asset:assets/source/portrait.png}}" width="150" alt="Portrait of Vasundhara Dixit">
+
+# Vasundhara Dixit
+
+### Data Analyst · Python Developer · Agentic AI Developer
+
+**Building intelligent solutions through data, AI and code.**
+
+Noida, Uttar Pradesh · [Email](mailto:vasudixit1826@gmail.com) · [GitHub](https://github.com/{{username}})
+
+[Featured projects](#featured-projects) · [Technical expertise](#technical-expertise) · [Contact](#contact)
 
 </div>
 
-**About me.** I'm **Vasundhara Dixit** — a Data Analyst, Python Developer and Agentic AI Developer. I build AI-powered solutions where intelligence meets creativity: turning data into decisions, teaching machines to see through computer vision, and exploring technology that can help make healthcare better. I bring creativity to technical work and design with Canva.
+---
 
-[Email](mailto:vasudixit1826@gmail.com){{linkedin}} · [GitHub](https://github.com/{{username}})
+## About me
 
-{{featured_section}}
-## Focus & toolkit
+I work across data analytics, Python development and AI, with interests in agentic systems, computer vision and healthcare technology. I like turning open-ended problems into practical experiments: understanding the data, building a focused solution, and making its behavior easier to inspect. Creative technology is part of that process too; I value clear, considered presentation alongside the engineering.
 
-**Focus:** Data Analytics · Python Development · Agentic AI · Artificial Intelligence & Machine Learning · Healthcare Technology · AI-powered Solutions · Computer Vision · Creative Technology
+## Technical expertise
 
-| Area | Tools |
-| --- | --- |
-| **Languages** | Python · HTML5 · CSS · C++ |
-| **AI / ML** | PyTorch · TensorFlow |
-| **Cloud** | AWS |
-| **Tools** | GitHub · Kaggle |
-| **Design** | Canva |
-| **Web / API** | Flask API |
+<img src="{{asset:assets/toolkit.svg}}" width="100%" alt="Technical expertise: Programming—Python, HTML5, CSS, C++; AI and machine learning—PyTorch, TensorFlow; Cloud—AWS; Tools—GitHub, Kaggle; Design—Canva; Web and API—Flask API.">
 
-<details>
-<summary>What I'm interested in</summary>
+## Featured projects
 
-- **Agentic AI** — systems that can plan, reason and act toward a goal
-- **Healthcare technology** — technology that helps people live healthier lives
-- **Computer vision** — helping machines understand what they see
-- **Data analytics** — finding the story inside the numbers
-- **Creative technology** — where design, art and code meet
+<!-- Project cards are generated from the verified allowlist in featured.yml. -->
+{{featured_projects}}
 
-</details>
+## Technical focus
+
+- **Data analytics** — using data to clarify patterns and support decisions.
+- **Artificial intelligence and machine learning** — building and evaluating applied model workflows.
+- **Agentic AI** — exploring systems that can plan and act toward a goal.
+- **Computer vision** — working with visual data and image-based problems.
+- **Healthcare technology** — exploring useful, responsible applications in health contexts.
+- **AI-powered applications** — connecting models with practical interfaces and workflows.
+- **Python development** — building readable tools and application logic.
 
 ## GitHub activity
 
-{{activity_summary}}
+<div align="center">
 
-<details>
-<summary>Statistics, contribution graph, languages, milestones and snake</summary>
+<img src="{{asset:assets/generated/stats.svg}}" width="100%" alt="Public repositories, stars and contributions from GitHub">
 
-<br>
+{{language_chart}}
 
-{{picture:assets/generated/stats-dark.svg,assets/generated/stats-light.svg|GitHub statistics for {{username}}}}
+<img src="{{asset:assets/generated/activity.svg}}" width="100%" alt="GitHub contribution activity during the last year">
 
-<br>
-
-{{picture:assets/generated/activity-dark.svg,assets/generated/activity-light.svg|Contribution activity over the last year}}
-
-<br>
-
-{{picture:assets/generated/langs-dark.svg,assets/generated/langs-light.svg|Most used languages in public repositories}}
-
-<br>
-
-{{picture:assets/generated/milestones-dark.svg,assets/generated/milestones-light.svg|Custom milestones, not official GitHub awards}}
-
-{{snake_section}}
-</details>
+</div>
 
 ## Contact
 
-{{picture:assets/lanyard.svg,assets/lanyard-light.svg|Vasundhara Dixit, Data Analyst, Python Developer, Agentic AI Developer, GitHub @Vasundhara-Dixit. The QR code opens her GitHub profile.}}
+**Email:** [vasudixit1826@gmail.com](mailto:vasudixit1826@gmail.com)  
+**GitHub:** [Vasundhara-Dixit](https://github.com/{{username}})  
+**Location:** Noida, Uttar Pradesh
 
-[Email](mailto:vasudixit1826@gmail.com){{linkedin}} · [GitHub](https://github.com/{{username}})
+> Build with intelligence, create with purpose, and let technology become an extension of your creativity.
 
-> *Build with intelligence, create with purpose, and let technology become an extension of your creativity.*
+<p align="right"><a href="#top">Back to top ↑</a></p>
 
-<sub>Live data refreshed {{updated}} UTC.</sub>
+<p align="center"><sub>GitHub activity cards last refreshed {{updated}} (UTC)</sub></p>

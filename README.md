@@ -1,105 +1,68 @@
-<!--
-  README.md is GENERATED from this file by scripts/generate_profile.py — edit THIS file (and featured.yml), never README.md alone.
-  Tokens (double braces): picture:dark.svg,light.svg|alt text  -> theme-paired <picture>
-                          featured_section | snake_section | activity_summary | linkedin | updated | username
--->
+<!-- Generated from README.template.md by scripts/generate_profile.py. Edit this template and featured.yml. -->
+
+<a id="top"></a>
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/banner.svg?v=f2b64469">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/banner-light.svg?v=20b3bf92">
-  <img alt="Vasundhara Dixit — Data Analyst, Python Developer, Agentic AI Developer. Data, intelligent systems and healthcare technology." src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/banner-light.svg?v=20b3bf92" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/source/portrait.png?v=908bc397" width="150" alt="Portrait of Vasundhara Dixit">
+
+# Vasundhara Dixit
+
+### Data Analyst · Python Developer · Agentic AI Developer
+
+**Building intelligent solutions through data, AI and code.**
+
+Noida, Uttar Pradesh · [Email](mailto:vasudixit1826@gmail.com) · [GitHub](https://github.com/Vasundhara-Dixit)
+
+[Featured projects](#featured-projects) · [Technical expertise](#technical-expertise) · [Contact](#contact)
 
 </div>
 
-**About me.** I'm **Vasundhara Dixit** — a Data Analyst, Python Developer and Agentic AI Developer. I build AI-powered solutions where intelligence meets creativity: turning data into decisions, teaching machines to see through computer vision, and exploring technology that can help make healthcare better. I bring creativity to technical work and design with Canva.
+---
 
-[Email](mailto:vasudixit1826@gmail.com) · [GitHub](https://github.com/Vasundhara-Dixit)
+## About me
 
-## Selected work
+I work across data analytics, Python development and AI, with interests in agentic systems, computer vision and healthcare technology. I like turning open-ended problems into practical experiments: understanding the data, building a focused solution, and making its behavior easier to inspect. Creative technology is part of that process too; I value clear, considered presentation alongside the engineering.
 
-<table width="100%"><tr><td width="50%" valign="top"><b><a href="https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model">LAYA Decision Model</a></b><br>PII decision/classification model with fine-tuning, validation and evaluation artifacts.<br><sub>Python · LAYA_For_Decision_model</sub></td><td width="50%" valign="top"><b><a href="https://github.com/Vasundhara-Dixit/RAG-Document-Application">RAG Document Application</a></b><br>Retrieval-augmented document application in Python, with an app, frontend, docs and tests.<br><sub>Python · RAG-Document-Application</sub></td></tr></table>
+## Technical expertise
 
-## Focus & toolkit
+<img src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/toolkit.svg?v=779b50a5" width="100%" alt="Technical expertise: Programming—Python, HTML5, CSS, C++; AI and machine learning—PyTorch, TensorFlow; Cloud—AWS; Tools—GitHub, Kaggle; Design—Canva; Web and API—Flask API.">
 
-**Focus:** Data Analytics · Python Development · Agentic AI · Artificial Intelligence & Machine Learning · Healthcare Technology · AI-powered Solutions · Computer Vision · Creative Technology
+## Featured projects
 
-| Area | Tools |
-| --- | --- |
-| **Languages** | Python · HTML5 · CSS · C++ |
-| **AI / ML** | PyTorch · TensorFlow |
-| **Cloud** | AWS |
-| **Tools** | GitHub · Kaggle |
-| **Design** | Canva |
-| **Web / API** | Flask API |
+<!-- Project cards are generated from the verified allowlist in featured.yml. -->
+<table width="100%"><tr><td width="34%" valign="top"><a href="https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model"><img src="assets/projects/laya-evaluation.svg" width="100%" alt="Verified LAYA Decision Model evaluation results: 89.50 percent test accuracy and 0.947 ROC-AUC on 800 items."></a><br><h3>LAYA Decision Model</h3><sub>Python · ★ 0</sub><p><a href="https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model">Repository ↗</a></p></td><td valign="top"><p><b>Problem</b><br>PII decision modeling and classification; the repository README describes fine-tuning and validation workflows.</p><p><b>Approach</b><br>A fine-tuned decision model with train, validation, test and out-of-distribution evaluation artifacts.</p><p><b>What’s in the repository</b><br>The public repository brings together the training and data-processing notebook, evaluation outputs, checkpoints and model weights.</p><p><b>Implementation</b><br>Held-out evaluation, threshold comparisons, calibration reporting and separate natural-test and OOD results are included in the repository.</p><p><b>Evidence</b><br>Test split (n=800, threshold 0.50): 89.50% accuracy; ROC-AUC 0.947. Natural test split (n=5,655): 88.91% accuracy; ROC-AUC 0.950.</p><p><b>Tools</b><br>Python · Jupyter · LAYA · Hugging Face Datasets · Transformers · pandas · PyArrow</p></td></tr></table>
 
-<details>
-<summary>What I'm interested in</summary>
+## Technical focus
 
-- **Agentic AI** — systems that can plan, reason and act toward a goal
-- **Healthcare technology** — technology that helps people live healthier lives
-- **Computer vision** — helping machines understand what they see
-- **Data analytics** — finding the story inside the numbers
-- **Creative technology** — where design, art and code meet
-
-</details>
+- **Data analytics** — using data to clarify patterns and support decisions.
+- **Artificial intelligence and machine learning** — building and evaluating applied model workflows.
+- **Agentic AI** — exploring systems that can plan and act toward a goal.
+- **Computer vision** — working with visual data and image-based problems.
+- **Healthcare technology** — exploring useful, responsible applications in health contexts.
+- **AI-powered applications** — connecting models with practical interfaces and workflows.
+- **Python development** — building readable tools and application logic.
 
 ## GitHub activity
 
-**Public repositories** 3 · **Contributions (last year)** 7 · **Stars earned** 0 · **Pull requests** — · **Issues** —  
-<sub>GitHub data as of 17 Dec 2026 UTC.</sub>
+<div align="center">
 
-<details>
-<summary>Statistics, contribution graph, languages, milestones and snake</summary>
+<img src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/stats.svg?v=44f859c8" width="100%" alt="Public repositories, stars and contributions from GitHub">
 
-<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/stats-dark.svg?v=68f53dda">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/stats-light.svg?v=de1c47b6">
-  <img alt="GitHub statistics for Vasundhara-Dixit" src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/stats-light.svg?v=de1c47b6" width="830">
-</picture>
 
-<br>
+<img src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/activity.svg?v=6ee647d2" width="100%" alt="GitHub contribution activity during the last year">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/activity-dark.svg?v=03484491">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/activity-light.svg?v=8f3c6a04">
-  <img alt="Contribution activity over the last year" src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/activity-light.svg?v=8f3c6a04" width="830">
-</picture>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/langs-dark.svg?v=2a9cb38d">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/langs-light.svg?v=8a662baa">
-  <img alt="Most used languages in public repositories" src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/langs-light.svg?v=8a662baa" width="830">
-</picture>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/milestones-dark.svg?v=693d9c54">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/milestones-light.svg?v=c3a4d6b8">
-  <img alt="Custom milestones, not official GitHub awards" src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/generated/milestones-light.svg?v=c3a4d6b8" width="830">
-</picture>
-
-### Contribution snake
-
-<p><a href="https://github.com/Vasundhara-Dixit">View my full contribution graph on GitHub</a></p>
-</details>
+</div>
 
 ## Contact
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/lanyard.svg?v=10fc2780">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/lanyard-light.svg?v=214b1acc">
-  <img alt="Vasundhara Dixit, Data Analyst, Python Developer, Agentic AI Developer, GitHub @Vasundhara-Dixit. The QR code opens her GitHub profile." src="https://raw.githubusercontent.com/Vasundhara-Dixit/Vasundhara-Dixit/main/assets/lanyard-light.svg?v=214b1acc" width="830">
-</picture>
+**Email:** [vasudixit1826@gmail.com](mailto:vasudixit1826@gmail.com)  
+**GitHub:** [Vasundhara-Dixit](https://github.com/Vasundhara-Dixit)  
+**Location:** Noida, Uttar Pradesh
 
-[Email](mailto:vasudixit1826@gmail.com) · [GitHub](https://github.com/Vasundhara-Dixit)
+> Build with intelligence, create with purpose, and let technology become an extension of your creativity.
 
-> *Build with intelligence, create with purpose, and let technology become an extension of your creativity.*
+<p align="right"><a href="#top">Back to top ↑</a></p>
 
-<sub>Live data refreshed 17 Dec 2026, 11:45 UTC.</sub>
+<p align="center"><sub>GitHub activity cards last refreshed 2026-09-22 (UTC)</sub></p>

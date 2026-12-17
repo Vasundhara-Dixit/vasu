@@ -1,42 +1,21 @@
-# ─────────────────────────────────────────────────────────────────────────────
-#  featured.yml — controls "Selected work" and a few profile settings
-# ─────────────────────────────────────────────────────────────────────────────
-#  • Order here = order on the profile (strongest public evidence first).
-#  • Only PUBLIC repositories are shown. If the section would be empty it is
-#    left out entirely (no setup text is ever shown to visitors), and the last
-#    validated selection is reused if GitHub cannot be reached.
-#  • `description:` is one hand-written sentence; without it the text is built
-#    from the repo's GitHub description / README — so WRITE ONE for any repo whose
-#    README is not yet project-specific.
-#  • `evidence:` adds visible links (notebook, metrics file, demo…). Only add
-#    links you have checked.
-#  • `enabled: false` hides an entry without deleting it.
-# ─────────────────────────────────────────────────────────────────────────────
-
+# Public repositories selected for the profile README.
+# Details below are sourced from the repository README and evaluation files.
 featured:
   - name: LAYA_For_Decision_model
     title: LAYA Decision Model
-    language: Python
-    description: "PII decision/classification model with fine-tuning, validation and evaluation artifacts."
-    # evidence:                       # add once the exact paths are confirmed, e.g.
-    #   - label: Evaluation notebook
-    #     url: https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model/blob/main/<notebook>.ipynb
-    #   - label: Final metrics
-    #     url: https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model/blob/main/final_metrics.csv
-  - name: RAG-Document-Application
-    title: RAG Document Application
-    language: Python
-    description: "Retrieval-augmented document application in Python, with an app, frontend, docs and tests."
+    problem: "PII decision modeling and classification; the repository README describes fine-tuning and validation workflows."
+    solution: "A fine-tuned decision model with train, validation, test and out-of-distribution evaluation artifacts."
+    contribution: "The public repository brings together the training and data-processing notebook, evaluation outputs, checkpoints and model weights."
+    technologies: "Python · Jupyter · LAYA · Hugging Face Datasets · Transformers · pandas · PyArrow"
+    implementation: "Held-out evaluation, threshold comparisons, calibration reporting and separate natural-test and OOD results are included in the repository."
+    results: "Test split (n=800, threshold 0.50): 89.50% accuracy; ROC-AUC 0.947. Natural test split (n=5,655): 88.91% accuracy; ROC-AUC 0.950."
+    preview: "assets/projects/laya-evaluation.svg"
+    preview_alt: "Verified LAYA Decision Model evaluation results: 89.50 percent test accuracy and 0.947 ROC-AUC on 800 items."
+    demo: ""
 
 # Maximum number of projects to display (2 per row).
-max_projects: 6
+max_projects: 4
 
-# Optional public LinkedIn link, shown next to Email / GitHub. Leave empty to hide.
-# Add it only when you are happy for it to be public, e.g.
-# linkedin: "https://www.linkedin.com/in/vasundhara-dixit-85b288349"
-linkedin: ""
-
-# Repositories to leave out of the Languages card (the profile repo's own
-# Python scripts would otherwise skew the chart).
+# Exclude the profile repository from language statistics.
 exclude_from_language_stats:
   - Vasundhara-Dixit
