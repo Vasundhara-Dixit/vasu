@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  featured.yml — controls "Selected work" and a few profile settings
+# ─────────────────────────────────────────────────────────────────────────────
+#  • Order here = order on the profile (strongest public evidence first).
+#  • Only PUBLIC repositories are shown. If the section would be empty it is
+#    left out entirely (no setup text is ever shown to visitors), and the last
+#    validated selection is reused if GitHub cannot be reached.
+#  • `description:` is one hand-written sentence; without it the text is built
+#    from the repo's GitHub description / README — so WRITE ONE for any repo whose
+#    README is not yet project-specific.
+#  • `evidence:` adds visible links (notebook, metrics file, demo…). Only add
+#    links you have checked.
+#  • `enabled: false` hides an entry without deleting it.
+# ─────────────────────────────────────────────────────────────────────────────
+
+featured:
+  - name: LAYA_For_Decision_model
+    title: LAYA Decision Model
+    language: Python
+    description: "PII decision/classification model with fine-tuning, validation and evaluation artifacts."
+    # evidence:                       # add once the exact paths are confirmed, e.g.
+    #   - label: Evaluation notebook
+    #     url: https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model/blob/main/<notebook>.ipynb
+    #   - label: Final metrics
+    #     url: https://github.com/Vasundhara-Dixit/LAYA_For_Decision_model/blob/main/final_metrics.csv
+  - name: RAG-Document-Application
+    title: RAG Document Application
+    language: Python
+    description: "Retrieval-augmented document application in Python, with an app, frontend, docs and tests."
+
+# Maximum number of projects to display (2 per row).
+max_projects: 6
+
+# Optional public LinkedIn link, shown next to Email / GitHub. Leave empty to hide.
+# Add it only when you are happy for it to be public, e.g.
+# linkedin: "https://www.linkedin.com/in/vasundhara-dixit-85b288349"
+linkedin: ""
+
+# Repositories to leave out of the Languages card (the profile repo's own
+# Python scripts would otherwise skew the chart).
+exclude_from_language_stats:
+  - Vasundhara-Dixit
